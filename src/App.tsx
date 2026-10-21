@@ -8,6 +8,7 @@ import Hackathons from './components/hackathons/Hackathons'
 import Projects from './components/projects/Projects'
 import Contact from './components/contact/Contact'
 import Footer from './components/layout/Footer'
+import ChatBot from './components/chat/ChatBot'
 
 export default function App() {
   return (
@@ -24,6 +25,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <ChatBot />
     </>
   )
 }
