@@ -8,9 +8,16 @@ function TechnologyGrid({ category, index }: { category: typeof technologyStack[
   return (
     <div className="border-t border-border pt-8 md:pt-10">
       <Reveal delay={baseDelay}>
-        <h3 className={`${theme.headingSection} mb-8 md:mb-10`}>
-          {category.label}
-        </h3>
+        <div className="flex items-center gap-4 mb-8 md:mb-10">
+          <h3 className={theme.headingSection}>
+            {category.label}
+          </h3>
+          {category.note && (
+            <span className="text-xs md:text-sm text-muted/60 italic">
+              ({category.note})
+            </span>
+          )}
+        </div>
       </Reveal>
 
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8 md:gap-10">

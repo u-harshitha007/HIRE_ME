@@ -1,9 +1,3 @@
-const STATS = [
-  { value: '2', label: 'First Place Wins' },
-  { value: '10+', label: 'Projects & Hackathons' },
-  { value: 'Open', label: 'To Opportunities' },
-]
-
 export default function Hero() {
   return (
     <section id="home" className="relative overflow-hidden bg-bg pt-16 md:pt-20">
@@ -20,27 +14,19 @@ export default function Hero() {
             className="slide-up-and-fade text-2xl sm:text-3xl md:text-4xl text-fg/90 mb-6 md:mb-8 font-light tracking-wide"
             style={{ animationDelay: '2.6s' }}
           >
-            AI Engineer / Developer
-          </p>
-
-          <p
-            className="slide-up-and-fade text-xl sm:text-2xl md:text-3xl text-muted mb-8 md:mb-10 font-light"
-            style={{ animationDelay: '2.7s' }}
-          >
-            Building systems and useful products.
+            Generative AI Developer
           </p>
 
           <p
             className="slide-up-and-fade text-base md:text-lg text-muted max-w-[600px] leading-relaxed mb-12 md:mb-14"
-            style={{ animationDelay: '2.8s' }}
+            style={{ animationDelay: '2.7s' }}
           >
-            I build AI-powered applications, intelligent systems, and practical software solutions. 
-            Focused on creating tools that solve real problems with clean code and thoughtful design.
+            Building intelligent applications, AI-powered systems, and software that solves real-world problems.
           </p>
 
           <div
             className="slide-up-and-fade flex flex-wrap gap-4 mb-12 md:mb-14"
-            style={{ animationDelay: '2.9s' }}
+            style={{ animationDelay: '2.8s' }}
           >
             <a
               href="#projects"
@@ -66,7 +52,7 @@ export default function Hero() {
 
           <div
             className="slide-up-and-fade flex items-center gap-6"
-            style={{ animationDelay: '3s' }}
+            style={{ animationDelay: '2.9s' }}
           >
             <a
               href="https://github.com/u-harshitha007"
@@ -86,21 +72,6 @@ export default function Hero() {
               LinkedIn
             </a>
           </div>
-        </div>
-
-        <div className="absolute bottom-12 md:bottom-16 right-4 md:right-10 flex flex-col gap-8 text-right">
-          {STATS.map((stat, i) => (
-            <div
-              key={stat.label}
-              className="slide-up-and-fade"
-              style={{ animationDelay: `${3 + i * 0.1}s` }}
-            >
-              <h5 className="text-3xl md:text-4xl lg:text-5xl font-display text-primary mb-1 uppercase tracking-tight">
-                {stat.value}
-              </h5>
-              <p className="text-muted text-xs md:text-sm uppercase tracking-wider">{stat.label}</p>
-            </div>
-          ))}
         </div>
       </div>
     </section>

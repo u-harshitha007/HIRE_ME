@@ -2,8 +2,8 @@
 export const knowledgeBase = {
   personal: {
     name: "U Harshitha",
-    title: "AI Engineer / Developer",
-    tagline: "Building systems and useful products",
+    title: "Generative AI Developer",
+    tagline: "Building intelligent applications, AI-powered systems, and software that solves real-world problems",
     location: "Bengaluru, India",
     email: "harshithauppar203@gmail.com",
     phone: "+91 6363276298",
@@ -16,7 +16,7 @@ export const knowledgeBase = {
     institution: "Cambridge Institute of Technology",
     location: "Bengaluru",
     status: "Currently pursuing",
-    specialization: "Data Science, AI Systems, Full-Stack Development",
+    specialization: "Data Science, Generative AI, Full-Stack Development",
   },
 
   roles: [
@@ -45,78 +45,59 @@ export const knowledgeBase = {
   ],
 
   technicalSkills: {
-    "AI & Machine Learning": [
+    "AI Engineering": [
       "Python (Advanced)",
-      "Generative AI / LLMs",
+      "LLMs (Large Language Models)",
+      "RAG (Retrieval-Augmented Generation)",
+      "LangChain",
+      "LangGraph",
       "AI Agents Development",
-      "Machine Learning",
-      "Deep Learning",
-      "Natural Language Processing",
-      "Computer Vision"
+      "Groq API",
+      "Generative AI",
+      "Prompt Engineering"
     ],
     "Data Science": [
       "NumPy",
       "Pandas",
       "Matplotlib",
       "Seaborn",
+      "SQL",
+      "Machine Learning",
       "Data Analysis",
       "Statistical Modeling",
-      "Data Visualization",
-      "Predictive Analytics"
+      "Data Visualization"
     ],
-    "Full Stack Development": [
-      "React (Advanced)",
-      "TypeScript",
+    "Full-Stack Development": [
+      "Python",
+      "React",
       "JavaScript",
-      "Node.js",
+      "TypeScript",
       "FastAPI",
-      "REST APIs",
       "PostgreSQL",
-      "MongoDB",
+      "REST APIs",
       "Responsive Design",
       "UI/UX Implementation"
     ],
-    "Blockchain": [
-      "Web3 Integration",
-      "Algorand Blockchain",
-      "Smart Contracts",
-      "Cryptographic Verification",
-      "Decentralized Applications"
-    ],
-    "Programming Languages": [
-      "Python (Primary)",
+    "Computer Science": [
       "C++",
-      "TypeScript",
-      "JavaScript",
-      "SQL"
-    ],
-    "Tools & Technologies": [
-      "Git & GitHub",
-      "Docker",
-      "VS Code",
-      "Postman",
-      "Linux/Unix",
-      "CI/CD"
-    ],
-    "DSA": [
       "Data Structures",
       "Algorithms",
-      "Problem Solving",
-      "Competitive Programming"
+      "System Design",
+      "Problem Solving"
     ]
   },
 
   softSkills: [
-    "Leadership - Led teams in multiple hackathons, Google Gemini Ambassador role",
-    "Communication - Conducted workshops, technical presentations, peer mentoring",
-    "Problem Solving - Winner of 2 first-place hackathons, strong algorithmic thinking",
+    "Leadership - Led teams in multiple hackathons",
+    "Communication - Conducted workshops, technical presentations",
+    "Problem Solving - Winner of 2 first-place hackathons",
     "Collaboration - GDG Core Team, cross-functional project work",
-    "Quick Learning - Rapidly adopted new technologies (Web3, AI, Blockchain)",
+    "Quick Learning - Rapidly adopted new technologies (AI, GenAI, Full-Stack)",
     "Public Speaking - Technical workshops and presentations",
     "Event Organization - GDG events, hackathons, community meetups",
     "Mentoring - Peer guidance, student engagement as Gemini Ambassador",
-    "Project Management - End-to-end project delivery in hackathons",
-    "Adaptability - Worked across AI, Blockchain, Web Dev domains",
+    "Project Management - End-to-end project delivery",
+    "Adaptability - Worked across AI, Full-Stack, Data Science domains",
     "Creative Thinking - Innovative solutions in hackathon projects",
     "Time Management - Balancing studies, community work, and projects"
   ],
@@ -203,38 +184,33 @@ export const knowledgeBase = {
 
   expertiseAreas: [
     {
-      area: "AI Systems & LLMs",
-      description: "Building AI-powered applications, working with generative AI, developing AI agents, and implementing LLM-based solutions",
-      experience: "Google Gemini Ambassador, multiple AI projects, PulseX AI Hackathon winner"
+      area: "AI Engineering & LLMs",
+      description: "Building AI-powered applications, working with LLMs, RAG systems, developing AI agents, and implementing Generative AI solutions",
+      experience: "Google Gemini Ambassador, multiple AI projects, PulseX AI Hackathon winner, hands-on with LangChain, LangGraph, and Groq API"
     },
     {
-      area: "Blockchain Development",
-      description: "Web3 integration, Algorand blockchain development, smart contracts, cryptographic systems",
-      experience: "3+ blockchain projects (SealIt, PrivaKYC, Farm2Market), security implementation"
-    },
-    {
-      area: "Full Stack Development",
-      description: "End-to-end web application development with modern stack (React, TypeScript, Node.js, FastAPI)",
+      area: "Full-Stack Development",
+      description: "End-to-end web application development with modern stack (React, TypeScript, Python, FastAPI)",
       experience: "Multiple full-stack projects, responsive design, API development"
     },
     {
       area: "Data Science",
-      description: "Data analysis, visualization, statistical modeling, predictive analytics",
+      description: "Data analysis, visualization, statistical modeling, machine learning",
       experience: "B.E. CSE (Data Science) specialization, practical project implementations"
     },
     {
-      area: "Security & Privacy",
-      description: "Cryptographic verification, data encryption, privacy-preserving systems, secure architecture",
-      experience: "SealIt, PrivaKYC projects, security-first development approach"
+      area: "Computer Science Fundamentals",
+      description: "Data structures, algorithms, system design, problem-solving with C++",
+      experience: "Currently strengthening fundamentals, competitive programming practice"
     }
   ],
 
   availability: {
     status: "Open to Opportunities",
     interests: [
-      "AI Engineer roles",
+      "Generative AI Developer roles",
+      "AI Engineer positions",
       "Full Stack Developer positions",
-      "Blockchain Developer roles",
       "Data Science positions",
       "Software Engineering internships",
       "Open source contributions",

@@ -50,13 +50,12 @@ export default function ChatBot() {
     if (lowerMessage.includes('skill') || lowerMessage.includes('tech') || lowerMessage.includes('know')) {
       return `Harshitha has a strong technical foundation across multiple domains:
 
-**AI & Machine Learning:** Python, Generative AI, LLMs, AI Agents, NLP, Computer Vision
-**Data Science:** NumPy, Pandas, Matplotlib, Seaborn, Statistical Modeling
-**Full Stack:** React, TypeScript, Node.js, FastAPI, PostgreSQL, MongoDB
-**Blockchain:** Web3, Algorand, Smart Contracts, Cryptography
-**Languages:** Python (Advanced), C++, TypeScript, JavaScript, SQL
+**AI Engineering:** Python, LLMs, RAG, LangChain, LangGraph, AI Agents, Groq API
+**Data Science:** NumPy, Pandas, Matplotlib, Seaborn, SQL, Machine Learning
+**Full-Stack Development:** Python, React, JavaScript, TypeScript, FastAPI, PostgreSQL
+**Computer Science:** C++, Data Structures, Algorithms, System Design (currently strengthening)
 
-She's a Google Gemini Student Ambassador, actively working with cutting-edge AI technologies. Her skills are proven through 2 first-place hackathon wins and 10+ projects.
+She's a Google Gemini Student Ambassador, actively working with cutting-edge AI technologies. Her skills are proven through 2 first-place hackathon wins and multiple projects.
 
 Would you like to know about specific technologies or see her projects in action?`
     }
@@ -106,46 +105,29 @@ These wins demonstrate her ability to deliver complete, production-ready solutio
     }
 
     // AI/ML specific
-    if (lowerMessage.includes(' ai ') || lowerMessage.includes('machine learning') || lowerMessage.includes('ml') || lowerMessage.includes('llm') || lowerMessage.includes('gemini')) {
-      return `Harshitha specializes in AI systems and is deeply involved in the AI ecosystem:
+    if (lowerMessage.includes(' ai ') || lowerMessage.includes('machine learning') || lowerMessage.includes('ml') || lowerMessage.includes('llm') || lowerMessage.includes('gemini') || lowerMessage.includes('rag') || lowerMessage.includes('langchain')) {
+      return `Harshitha specializes in Generative AI and is deeply involved in the AI ecosystem:
 
 **Role:** Google Gemini Student Ambassador
 - Promotes AI-focused learning and generative AI tools among students
 - Conducts workshops on AI/ML technologies
 - Peer-to-peer technical mentoring
 
-**AI Expertise:**
-- Generative AI & LLMs
-- AI Agents Development  
-- Machine Learning & Deep Learning
-- Natural Language Processing
-- Computer Vision
+**AI Engineering Expertise:**
+- LLMs (Large Language Models)
+- RAG (Retrieval-Augmented Generation)
+- LangChain & LangGraph
+- AI Agents Development
+- Groq API
+- Prompt Engineering
 
 **Practical Experience:**
 - Won PulseX Phase-3 AI Hackathon (First Place)
 - Built VILTRUM - AI traffic intelligence platform
 - Worked on multiple AI-powered applications
+- Hands-on experience with modern AI frameworks
 
-She's at the forefront of AI innovation as a student developer!`
-    }
-
-    // Blockchain
-    if (lowerMessage.includes('blockchain') || lowerMessage.includes('web3') || lowerMessage.includes('crypto') || lowerMessage.includes('algorand')) {
-      return `Harshitha has significant blockchain development experience:
-
-**Blockchain Skills:**
-- Web3 Integration
-- Algorand Blockchain Development
-- Smart Contracts
-- Cryptographic Verification
-- Decentralized Applications (dApps)
-
-**Blockchain Projects:**
-1. **Farm 2 Market** - Algorand-based B2C SaaS (Hackathon Winner)
-2. **PrivaKYC** - Privacy-preserving KYC with Algorand
-3. **SealIt** - Document authentication on blockchain
-
-She implements security-first architecture with real-world blockchain applications, not just theoretical knowledge!`
+She's at the forefront of Generative AI innovation as a student developer!`
     }
 
     // Soft Skills
@@ -172,9 +154,12 @@ She's not just a strong developer, but also a community builder and effective co
     }
 
     // Experience/Background
-    if (lowerMessage.includes('experience') || lowerMessage.includes('background') || lowerMessage.includes('education')) {
+    if (lowerMessage.includes('experience') || lowerMessage.includes('background') || lowerMessage.includes('education') || lowerMessage.includes('about')) {
       return `**Education:**
 B.E. CSE (Data Science) student at Cambridge Institute of Technology, Bengaluru
+
+**Professional Summary:**
+Generative AI Developer building intelligent applications, AI-powered systems, and software that solves real-world problems.
 
 **Key Roles:**
 
@@ -190,9 +175,9 @@ B.E. CSE (Data Science) student at Cambridge Institute of Technology, Bengaluru
 
 **Track Record:**
 - 2 First Place Hackathon Wins
-- 10+ Projects Completed
+- Multiple Projects in AI Engineering, Full-Stack, and Data Science
 - Active in developer communities
-- Strong focus on AI, Blockchain, and Full Stack development
+- Strong focus on Generative AI, LLMs, RAG systems, and AI agents
 
 She combines academic knowledge with practical, real-world project experience!`
     }
@@ -202,9 +187,9 @@ She combines academic knowledge with practical, real-world project experience!`
       return `Yes, Harshitha is **OPEN TO OPPORTUNITIES**! 
 
 **Interested In:**
-✅ AI Engineer roles
+✅ Generative AI Developer roles
+✅ AI Engineer positions
 ✅ Full Stack Developer positions  
-✅ Blockchain Developer roles
 ✅ Data Science positions
 ✅ Software Engineering internships
 ✅ Collaborative projects
@@ -217,9 +202,10 @@ She combines academic knowledge with practical, real-world project experience!`
 
 **Why Consider Harshitha:**
 - Proven track record (2 hackathon wins)
-- Multi-domain expertise (AI, Blockchain, Full Stack)
+- Multi-domain expertise (AI Engineering, Full-Stack, Data Science)
 - Strong community involvement (Google Gemini Ambassador)
-- Quick learner, passionate about building useful products
+- Quick learner, passionate about building intelligent applications
+- Hands-on with modern AI frameworks (LangChain, LangGraph, RAG systems)
 
 **Contact:**
 📧 harshithauppar203@gmail.com
@@ -247,22 +233,22 @@ Feel free to reach out - she's actively looking for interesting opportunities.`
     return `I'm here to help you learn about Harshitha! Here's a quick overview:
 
 **Who is Harshitha?**
-AI Engineer/Developer | B.E. CSE (Data Science) Student | Google Gemini Student Ambassador
+Generative AI Developer | B.E. CSE (Data Science) Student | Google Gemini Student Ambassador
 
 **Key Highlights:**
 🏆 2 First Place Hackathon Wins (Buzi Buzz-26, PulseX AI)
-💡 10+ Projects in AI, Blockchain, and Full Stack
+💡 Multiple Projects in AI Engineering, Full-Stack, and Data Science
 🌟 Google Gemini Ambassador & GDG Core Team
 🚀 Open to Opportunities
 
-**Expertise:** AI/ML, Blockchain, Full Stack Development, Data Science
+**Expertise:** AI Engineering (LLMs, RAG, LangChain), Full-Stack Development, Data Science
 
 **You can ask me about:**
 - Technical skills and technologies
 - Projects and achievements
 - Hackathon wins
-- AI/ML experience
-- Blockchain projects  
+- AI/GenAI experience
+- Full-stack development
 - Soft skills and leadership
 - Availability and opportunities
 
